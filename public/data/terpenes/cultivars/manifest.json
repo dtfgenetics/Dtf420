@@ -5,7 +5,7 @@
   "cultivarCount": 2658,
   "publishableCultivarCount": 1300,
   "minimumSamples": 5,
-  "generatedAt": "2026-11-01T11:53:57.406Z",
+  "generatedAt": "2026-12-01T23:59:06.270Z",
   "shardStrategy": "first-alphanumeric-character-of-cultivar-slug",
   "shards": [
     {
