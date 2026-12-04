@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "status": "compiled",
   "sourceId": "PUBCHEM-PUG-VIEW",
-  "generatedAt": "2026-11-03T15:16:28.226Z",
+  "generatedAt": "2026-12-04T06:47:22.285Z",
   "headings": [
     "Boiling Point",
     "Melting Point",
@@ -16,7 +16,7 @@
       "slug": "beta-myrcene",
       "pubchemCid": 31253,
       "sourceId": "PUBCHEM-PUG-VIEW",
-      "fetchedAt": "2026-11-03T15:16:08.019Z",
+      "fetchedAt": "2026-12-04T06:46:55.647Z",
       "properties": {
         "Boiling Point": [
           {
@@ -276,7 +276,7 @@
       "slug": "limonene",
       "pubchemCid": 22311,
       "sourceId": "PUBCHEM-PUG-VIEW",
-      "fetchedAt": "2026-11-03T15:16:09.582Z",
+      "fetchedAt": "2026-12-04T06:46:57.904Z",
       "properties": {
         "Boiling Point": [
           {
@@ -300,7 +300,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 54,
+                "referenceNumber": 55,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "1809",
                 "name": "LIMONENE",
@@ -315,7 +315,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 96,
+                "referenceNumber": 97,
                 "sourceName": "Occupational Safety and Health Administration (OSHA)",
                 "sourceId": "797",
                 "name": "LIMONENE",
@@ -347,7 +347,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 54,
+                "referenceNumber": 55,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "1809",
                 "name": "LIMONENE",
@@ -362,7 +362,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 96,
+                "referenceNumber": 97,
                 "sourceName": "Occupational Safety and Health Administration (OSHA)",
                 "sourceId": "797",
                 "name": "LIMONENE",
@@ -379,7 +379,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 52,
+                "referenceNumber": 53,
                 "sourceName": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases",
                 "sourceId": "hz7847",
                 "name": "Limonene",
@@ -394,7 +394,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 54,
+                "referenceNumber": 55,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "1809",
                 "name": "LIMONENE",
@@ -426,7 +426,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 54,
+                "referenceNumber": 55,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "1809",
                 "name": "LIMONENE",
@@ -441,7 +441,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 96,
+                "referenceNumber": 97,
                 "sourceName": "Occupational Safety and Health Administration (OSHA)",
                 "sourceId": "797",
                 "name": "LIMONENE",
@@ -473,7 +473,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 52,
+                "referenceNumber": 53,
                 "sourceName": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases",
                 "sourceId": "hz7847",
                 "name": "Limonene",
@@ -488,7 +488,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 54,
+                "referenceNumber": 55,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "1809",
                 "name": "LIMONENE",
@@ -503,7 +503,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 96,
+                "referenceNumber": 97,
                 "sourceName": "Occupational Safety and Health Administration (OSHA)",
                 "sourceId": "797",
                 "name": "LIMONENE",
@@ -520,7 +520,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 54,
+                "referenceNumber": 55,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "1809",
                 "name": "LIMONENE",
@@ -536,7 +536,7 @@
       "slug": "alpha-pinene",
       "pubchemCid": 6654,
       "sourceId": "PUBCHEM-PUG-VIEW",
-      "fetchedAt": "2026-11-03T15:16:11.144Z",
+      "fetchedAt": "2026-12-04T06:46:59.871Z",
       "properties": {
         "Boiling Point": [
           {
@@ -901,7 +901,7 @@
       "slug": "beta-pinene",
       "pubchemCid": 14896,
       "sourceId": "PUBCHEM-PUG-VIEW",
-      "fetchedAt": "2026-11-03T15:16:12.880Z",
+      "fetchedAt": "2026-12-04T06:47:01.811Z",
       "properties": {
         "Boiling Point": [
           {
@@ -910,7 +910,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 38,
+                "referenceNumber": 37,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "5615",
                 "name": "BETA-PINENE",
@@ -925,7 +925,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 38,
+                "referenceNumber": 37,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "5615",
                 "name": "BETA-PINENE",
@@ -940,7 +940,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 42,
+                "referenceNumber": 41,
                 "sourceName": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)",
                 "sourceId": "f_1329",
                 "name": "6,6-Dimethyl-2-methylenebicyclo(3.1.1)heptane",
@@ -955,7 +955,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 73,
+                "referenceNumber": 71,
                 "sourceName": "Occupational Safety and Health Administration (OSHA)",
                 "sourceId": "1021",
                 "name": "β-PINENE",
@@ -972,7 +972,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 38,
+                "referenceNumber": 37,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "5615",
                 "name": "BETA-PINENE",
@@ -987,7 +987,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 73,
+                "referenceNumber": 71,
                 "sourceName": "Occupational Safety and Health Administration (OSHA)",
                 "sourceId": "1021",
                 "name": "β-PINENE",
@@ -1004,7 +1004,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 36,
+                "referenceNumber": 35,
                 "sourceName": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases",
                 "sourceId": "hz3914",
                 "name": "beta-Pinene",
@@ -1019,7 +1019,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 38,
+                "referenceNumber": 37,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "5615",
                 "name": "BETA-PINENE",
@@ -1034,7 +1034,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 73,
+                "referenceNumber": 71,
                 "sourceName": "Occupational Safety and Health Administration (OSHA)",
                 "sourceId": "1021",
                 "name": "β-PINENE",
@@ -1051,7 +1051,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 38,
+                "referenceNumber": 37,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "5615",
                 "name": "BETA-PINENE",
@@ -1066,7 +1066,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 42,
+                "referenceNumber": 41,
                 "sourceName": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)",
                 "sourceId": "f_1329",
                 "name": "6,6-Dimethyl-2-methylenebicyclo(3.1.1)heptane",
@@ -1081,7 +1081,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 73,
+                "referenceNumber": 71,
                 "sourceName": "Occupational Safety and Health Administration (OSHA)",
                 "sourceId": "1021",
                 "name": "β-PINENE",
@@ -1098,7 +1098,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 38,
+                "referenceNumber": 37,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "5615",
                 "name": "BETA-PINENE",
@@ -1113,7 +1113,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 73,
+                "referenceNumber": 71,
                 "sourceName": "Occupational Safety and Health Administration (OSHA)",
                 "sourceId": "1021",
                 "name": "β-PINENE",
@@ -1130,7 +1130,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 38,
+                "referenceNumber": 37,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "5615",
                 "name": "BETA-PINENE",
@@ -1145,7 +1145,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 42,
+                "referenceNumber": 41,
                 "sourceName": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)",
                 "sourceId": "f_1329",
                 "name": "6,6-Dimethyl-2-methylenebicyclo(3.1.1)heptane",
@@ -1161,7 +1161,7 @@
       "slug": "terpinolene",
       "pubchemCid": 11463,
       "sourceId": "PUBCHEM-PUG-VIEW",
-      "fetchedAt": "2026-11-03T15:16:14.514Z",
+      "fetchedAt": "2026-12-04T06:47:03.724Z",
       "properties": {
         "Boiling Point": [
           {
@@ -1376,7 +1376,7 @@
       "slug": "linalool",
       "pubchemCid": 6549,
       "sourceId": "PUBCHEM-PUG-VIEW",
-      "fetchedAt": "2026-11-03T15:16:16.342Z",
+      "fetchedAt": "2026-12-04T06:47:05.836Z",
       "properties": {
         "Boiling Point": [
           {
@@ -1385,7 +1385,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 40,
+                "referenceNumber": 41,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "645",
                 "name": "LINALOOL",
@@ -1400,7 +1400,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 41,
+                "referenceNumber": 42,
                 "sourceName": "Human Metabolome Database (HMDB)",
                 "sourceId": "HMDB0036100",
                 "name": "3,7-Dimethyl-1,6-octadien-3-ol",
@@ -1415,7 +1415,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 48,
+                "referenceNumber": 49,
                 "sourceName": "ILO-WHO International Chemical Safety Cards (ICSCs)",
                 "sourceId": "0912",
                 "name": "LINALOOL",
@@ -1430,7 +1430,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 55,
+                "referenceNumber": 56,
                 "sourceName": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)",
                 "sourceId": "f_357",
                 "name": "3,7-Dimethylocta-1,6-dien-3-ol",
@@ -1447,7 +1447,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 40,
+                "referenceNumber": 41,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "645",
                 "name": "LINALOOL",
@@ -1462,7 +1462,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 41,
+                "referenceNumber": 42,
                 "sourceName": "Human Metabolome Database (HMDB)",
                 "sourceId": "HMDB0036100",
                 "name": "3,7-Dimethyl-1,6-octadien-3-ol",
@@ -1479,7 +1479,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 38,
+                "referenceNumber": 39,
                 "sourceName": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases",
                 "sourceId": "hz5839",
                 "name": "Linalool",
@@ -1494,7 +1494,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 40,
+                "referenceNumber": 41,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "645",
                 "name": "LINALOOL",
@@ -1509,7 +1509,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 48,
+                "referenceNumber": 49,
                 "sourceName": "ILO-WHO International Chemical Safety Cards (ICSCs)",
                 "sourceId": "0912",
                 "name": "LINALOOL",
@@ -1526,7 +1526,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 40,
+                "referenceNumber": 41,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "645",
                 "name": "LINALOOL",
@@ -1541,7 +1541,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 40,
+                "referenceNumber": 41,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "645",
                 "name": "LINALOOL",
@@ -1556,7 +1556,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 48,
+                "referenceNumber": 49,
                 "sourceName": "ILO-WHO International Chemical Safety Cards (ICSCs)",
                 "sourceId": "0912",
                 "name": "LINALOOL",
@@ -1571,7 +1571,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 55,
+                "referenceNumber": 56,
                 "sourceName": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)",
                 "sourceId": "f_357",
                 "name": "3,7-Dimethylocta-1,6-dien-3-ol",
@@ -1588,7 +1588,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 40,
+                "referenceNumber": 41,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "645",
                 "name": "LINALOOL",
@@ -1603,7 +1603,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 40,
+                "referenceNumber": 41,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "645",
                 "name": "LINALOOL",
@@ -1618,7 +1618,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 48,
+                "referenceNumber": 49,
                 "sourceName": "ILO-WHO International Chemical Safety Cards (ICSCs)",
                 "sourceId": "0912",
                 "name": "LINALOOL",
@@ -1635,7 +1635,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 40,
+                "referenceNumber": 41,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "645",
                 "name": "LINALOOL",
@@ -1650,7 +1650,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 55,
+                "referenceNumber": 56,
                 "sourceName": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)",
                 "sourceId": "f_357",
                 "name": "3,7-Dimethylocta-1,6-dien-3-ol",
@@ -1666,7 +1666,7 @@
       "slug": "beta-caryophyllene",
       "pubchemCid": 5281515,
       "sourceId": "PUBCHEM-PUG-VIEW",
-      "fetchedAt": "2026-11-03T15:16:17.754Z",
+      "fetchedAt": "2026-12-04T06:47:07.677Z",
       "properties": {
         "Boiling Point": [
           {
@@ -1805,7 +1805,7 @@
       "slug": "alpha-humulene",
       "pubchemCid": 5281520,
       "sourceId": "PUBCHEM-PUG-VIEW",
-      "fetchedAt": "2026-11-03T15:16:19.183Z",
+      "fetchedAt": "2026-12-04T06:47:09.532Z",
       "properties": {
         "Boiling Point": [
           {
@@ -1851,7 +1851,7 @@
       "slug": "squalene",
       "pubchemCid": 638072,
       "sourceId": "PUBCHEM-PUG-VIEW",
-      "fetchedAt": "2026-11-03T15:16:20.726Z",
+      "fetchedAt": "2026-12-04T06:47:11.933Z",
       "properties": {
         "Boiling Point": [
           {
@@ -1875,7 +1875,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 36,
+                "referenceNumber": 35,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "8242",
                 "name": "Squalene",
@@ -1907,7 +1907,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 36,
+                "referenceNumber": 35,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "8242",
                 "name": "Squalene",
@@ -1922,7 +1922,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 37,
+                "referenceNumber": 36,
                 "sourceName": "Human Metabolome Database (HMDB)",
                 "sourceId": "HMDB0000256",
                 "name": "Squalene",
@@ -1939,7 +1939,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 94,
+                "referenceNumber": 93,
                 "sourceName": "PAC Chemical Database, U.S. Department of Energy",
                 "sourceId": "111-02-4",
                 "name": "Squalene; (2,6,10,15,19,23-Hexamethyl-2,6,10,14,18,22-tetracosahexene, (all-E)-)",
@@ -1971,7 +1971,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 36,
+                "referenceNumber": 35,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "8242",
                 "name": "Squalene",
@@ -1986,7 +1986,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 94,
+                "referenceNumber": 93,
                 "sourceName": "PAC Chemical Database, U.S. Department of Energy",
                 "sourceId": "111-02-4",
                 "name": "Squalene; (2,6,10,15,19,23-Hexamethyl-2,6,10,14,18,22-tetracosahexene, (all-E)-)",
@@ -2018,7 +2018,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 36,
+                "referenceNumber": 35,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "8242",
                 "name": "Squalene",
@@ -2035,7 +2035,7 @@
             "description": "PEER REVIEWED",
             "references": [
               {
-                "referenceNumber": 36,
+                "referenceNumber": 35,
                 "sourceName": "Hazardous Substances Data Bank (HSDB)",
                 "sourceId": "8242",
                 "name": "Squalene",
@@ -2051,7 +2051,7 @@
       "slug": "beta-carotene",
       "pubchemCid": 5280489,
       "sourceId": "PUBCHEM-PUG-VIEW",
-      "fetchedAt": "2026-11-03T15:16:22.230Z",
+      "fetchedAt": "2026-12-04T06:47:14.422Z",
       "properties": {
         "Boiling Point": [
           {
@@ -2158,7 +2158,7 @@
       "slug": "e-beta-ocimene",
       "pubchemCid": 5281553,
       "sourceId": "PUBCHEM-PUG-VIEW",
-      "fetchedAt": "2026-11-03T15:16:23.717Z",
+      "fetchedAt": "2026-12-04T06:47:16.257Z",
       "properties": {
         "Boiling Point": [
           {
@@ -2188,7 +2188,7 @@
       "slug": "z-beta-ocimene",
       "pubchemCid": 5320250,
       "sourceId": "PUBCHEM-PUG-VIEW",
-      "fetchedAt": "2026-11-03T15:16:25.146Z",
+      "fetchedAt": "2026-12-04T06:47:18.304Z",
       "properties": {
         "Boiling Point": [
           {
@@ -2218,7 +2218,7 @@
       "slug": "alpha-terpinene",
       "pubchemCid": 7462,
       "sourceId": "PUBCHEM-PUG-VIEW",
-      "fetchedAt": "2026-11-03T15:16:26.683Z",
+      "fetchedAt": "2026-12-04T06:47:20.453Z",
       "properties": {
         "Boiling Point": [
           {
@@ -2227,7 +2227,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 32,
+                "referenceNumber": 33,
                 "sourceName": "Human Metabolome Database (HMDB)",
                 "sourceId": "HMDB0036995",
                 "name": "alpha-Terpinene",
@@ -2242,7 +2242,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 42,
+                "referenceNumber": 43,
                 "sourceName": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)",
                 "sourceId": "f_1338",
                 "name": "p-Mentha-1,3-diene",
@@ -2259,7 +2259,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 32,
+                "referenceNumber": 33,
                 "sourceName": "Human Metabolome Database (HMDB)",
                 "sourceId": "HMDB0036995",
                 "name": "alpha-Terpinene",
@@ -2277,7 +2277,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 42,
+                "referenceNumber": 43,
                 "sourceName": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)",
                 "sourceId": "f_1338",
                 "name": "p-Mentha-1,3-diene",
@@ -2295,7 +2295,7 @@
             "description": null,
             "references": [
               {
-                "referenceNumber": 42,
+                "referenceNumber": 43,
                 "sourceName": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)",
                 "sourceId": "f_1338",
                 "name": "p-Mentha-1,3-diene",
@@ -2311,7 +2311,7 @@
       "slug": "gamma-terpinene",
       "pubchemCid": 7461,
       "sourceId": "PUBCHEM-PUG-VIEW",
-      "fetchedAt": "2026-11-03T15:16:28.226Z",
+      "fetchedAt": "2026-12-04T06:47:22.285Z",
       "properties": {
         "Boiling Point": [
           {
