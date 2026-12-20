@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useMemo, useState, useSyncExternalStore } from "react";
 import glossary from "@/content/education-glossary.json";
 import styles from "./page.module.css";
 
@@ -11,8 +11,24 @@ function normalize(value: string) {
   return value.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 }
 
+function subscribeToHistory(onChange: () => void) {
+  window.addEventListener("popstate", onChange);
+  return () => window.removeEventListener("popstate", onChange);
+}
+
+function getLinkedTerm() {
+  return (new URLSearchParams(window.location.search).get("term") ?? "").trim().slice(0, 120);
+}
+
+const getStaticTerm = () => "";
+
 export function GlossaryExplorer() {
-  const [query, setQuery] = useState("");
+  // Production exports static HTML. Resolve lesson links on hydration without
+  // making the page dynamic or clobbering a visitor's subsequent edit.
+  const linkedTerm = useSyncExternalStore(subscribeToHistory, getLinkedTerm, getStaticTerm);
+  const [edit, setQuery] = useState<{ linkedTerm: string; value: string } | null>(null);
+  const query = edit?.linkedTerm === linkedTerm ? edit.value : linkedTerm;
+  const editQuery = (value: string) => setQuery({ linkedTerm, value });
   const [category, setCategory] = useState("All");
 
   const filtered = useMemo(() => {
@@ -33,7 +49,7 @@ export function GlossaryExplorer() {
           <input
             type="search"
             value={query}
-            onChange={(event) => setQuery(event.target.value)}
+            onChange={(event) => editQuery(event.target.value)}
             placeholder="Try VPD, chlorosis, rhizosphere, EC…"
             autoComplete="off"
           />
@@ -76,7 +92,7 @@ export function GlossaryExplorer() {
         <section className={styles.empty} aria-live="polite">
           <h2>No glossary match</h2>
           <p>Try a shorter term, an abbreviation, or switch the category filter back to All.</p>
-          <button type="button" onClick={() => { setQuery(""); setCategory("All"); }}>Clear filters</button>
+          <button type="button" onClick={() => { editQuery(""); setCategory("All"); }}>Clear filters</button>
         </section>
       )}
     </>
