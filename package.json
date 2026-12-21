@@ -117,14 +117,14 @@
   },
   "dependencies": {
     "@colyseus/sdk": "0.18.10",
-    "better-auth": "1.7.28",
+    "better-auth": "1.7.30",
     "drizzle-orm": "0.45.4",
-    "mysql2": "3.24.6",
-    "next": "16.4.6",
-    "phaser": "4.2.1",
+    "mysql2": "3.27.0",
+    "next": "16.5.3",
+    "phaser": "4.3.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "zod": "4.6.7"
   },
   "devDependencies": {
